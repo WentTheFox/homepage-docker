@@ -74,7 +74,7 @@ export default function Item({ service, groupName, useEqualHeights, masonry }) {
               href={service.href}
               target={service.target ?? settings.target ?? "_blank"}
               rel="noreferrer"
-              className="flex-1 flex items-center justify-between rounded-r-md service-title-text"
+              className="flex-1 flex items-center justify-between rounded-r-md service-title-text after:absolute after:inset-0 after:content-['']"
             >
               <div className="flex-1 px-2 py-2 text-sm text-left z-10 service-name">
                 {service.name}
