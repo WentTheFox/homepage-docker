@@ -2,7 +2,7 @@
 
 ## Fork notes (WentTheFox/homepage)
 
-This is a personal fork. Upstream's agent guidance (CONTRIBUTING.md's AI rules, contribution boundaries, issue/security report rules) was removed from this file on purpose; it is not the fork's workflow. Do not open pull requests to `gethomepage/homepage` from agent work. Facts below were checked on 2026-11-12, on top of upstream 2.8.0.
+This is a personal fork. Upstream's agent guidance (CONTRIBUTING.md's AI rules, contribution boundaries, issue/security report rules) was removed from this file on purpose; it is not the fork's workflow. Do not open pull requests to `gethomepage/homepage` from agent work. Facts below were checked on 2026-12-09, on top of upstream 2.9.1.
 
 Repository basics: Next.js app managed with `pnpm`. Check with `pnpm lint` and `pnpm test`; formatting is handled by pre-commit (`pre-commit run --files <changed-files>`). Widgets live in `src/widgets/`, components in `src/components/`, pages and API routes in `src/pages/`, shared logic in `src/utils/`, docs in `docs/`.
 
