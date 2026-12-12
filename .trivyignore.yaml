@@ -1,0 +1,25 @@
+misconfigurations:
+  - id: DS-0002
+    paths:
+      - Dockerfile
+    statement: >-
+      Upstream entrypoint defaults to root for backward compatibility
+      (PUID unset, docker-entrypoint.sh) and drops privileges via su-exec
+      when PUID/runAsUser is set; Rathalos runs the pod as uid 1000.
+      Changing the image default USER would break existing root-owned
+      config volumes, so this stays an upstream-behavior exception.
+  - id: AVD-DS-0002
+    paths:
+      - Dockerfile
+    statement: Alias of the DS-0002 exception above (older check-ID spelling).
+  - id: DS-0002
+    paths:
+      - .devcontainer/Dockerfile
+    statement: >-
+      Upstream VS Code devcontainer declaration for local development
+      only; it is never built or published (the deployed image comes
+      from the root Dockerfile via publish-fork.yml).
+  - id: AVD-DS-0002
+    paths:
+      - .devcontainer/Dockerfile
+    statement: Alias of the DS-0002 exception above (older check-ID spelling).
